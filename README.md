@@ -1,3 +1,5 @@
+
+
 [![DOI](https://zenodo.org/badge/227602878.svg)](https://zenodo.org/badge/latestdoi/227602878)
 
 
@@ -9,7 +11,6 @@ Its features are:
 * Static and dynamic coverage extraction of JMH benchmarks
 * Test case prioritization of benchmarks
 * A command line interface for standard features and an API for more fine-granular features   
-
 
 
 
@@ -26,7 +27,6 @@ Its features are:
     artifactID = `bencher`,
     and
     version = `0.5.0`.
-
 
 
 
@@ -135,7 +135,7 @@ java -jar bencher.jar \
     dc \
     -f project.jar \
     -inc "ch.uzh.ifi.seal.myproject,other.pkg,java.lang" \
-    -covpb
+    -covpb \
     -cut METHOD
 ```
 
